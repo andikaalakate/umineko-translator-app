@@ -387,11 +387,11 @@ Namespace UminekoTranslator
 
         ''' <summary>Errors for a single line (editor realtime badges).</summary>
         Public Function ValidateLine(packet As Packet, item As PacketItem, outMap As Dictionary(Of Integer, String)) As List(Of String)
-            Dim single As New Packet()
-            single.Meta = packet.Meta
-            single.Items = New List(Of PacketItem)()
-            single.Items.Add(item)
-            Return Validate(single, outMap)
+            Dim singlePkt As New Packet()
+            singlePkt.Meta = packet.Meta
+            singlePkt.Items = New List(Of PacketItem)()
+            singlePkt.Items.Add(item)
+            Return Validate(singlePkt, outMap)
         End Function
 
     End Module
