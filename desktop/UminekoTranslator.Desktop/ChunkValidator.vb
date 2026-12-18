@@ -87,7 +87,7 @@ Namespace UminekoTranslator
                 u.TrailSpace = False
                 Return u
             End If
-            Dim stripped As String = raw.TrimEnd(New Char() {Chr(13), Chr(10)})
+            Dim stripped As String = raw.TrimEnd(New Char() {Microsoft.VisualBasic.ChrW(13), Microsoft.VisualBasic.ChrW(10)})
             If stripped.Length >= 2 AndAlso stripped.StartsWith("`") AndAlso stripped.EndsWith("`") Then
                 Dim inner As String = stripped.Substring(1, stripped.Length - 2)
                 u.HasBackticks = True
@@ -329,7 +329,7 @@ Namespace UminekoTranslator
                     errors.Add("L" & ln & ": empty translation for non-empty source")
                     Continue For
                 End If
-                If idnRaw <> idnRaw.TrimEnd(New Char() {" "c, Chr(9), Chr(13), Chr(10)}) Then
+                If idnRaw <> idnRaw.TrimEnd(New Char() {" "c, Microsoft.VisualBasic.ChrW(9), Microsoft.VisualBasic.ChrW(13), Microsoft.VisualBasic.ChrW(10)}) Then
                     errors.Add("L" & ln & ": trailing whitespace outside backticks")
                 End If
                 Dim idnU As Unwrapped = UnwrapBackticks(idnRaw)
