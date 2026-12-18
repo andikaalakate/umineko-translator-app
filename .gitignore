@@ -1,0 +1,21 @@
+## Android / Gradle
+.gradle/
+local.properties
+*/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+## .NET / VB
+bin/
+obj/
+*.user
+*.suo
+
+## Secrets
+*.keystore
+*.jks
+keystore.properties
