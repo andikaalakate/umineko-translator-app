@@ -13,6 +13,7 @@ import id.umineko.translator.data.TasksEntry
 import id.umineko.translator.data.TokenStore
 import id.umineko.translator.data.UtProject
 import java.io.File
+import kotlinx.serialization.encodeToString
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -83,7 +84,9 @@ class AppState(
         // translation/packets/<ep>/<stem>_chunk_NNN.json ->
         // translation/draft/chunks/<ep>/<stem>_chunk_NNN.json
         val parts = packetRelpathIn.split("/")
-        val ep = packet.meta.episode.ifEmpty { parts.getOrNull(2) ?: "" }
+        val ep = packet?.meta?.episode?.takeIf { it.isNotEmpty() }
+            ?: (parts.getOrNull(2) ?: "")
+
         val name = parts.last()
         return "translation/draft/chunks/$ep/$name"
     }

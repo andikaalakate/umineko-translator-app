@@ -42,6 +42,7 @@ import id.umineko.translator.data.ChunkValidator
 import id.umineko.translator.data.GitHubClient
 import id.umineko.translator.data.PacketItem
 import id.umineko.translator.data.PacketJson
+import kotlinx.serialization.encodeToString
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -182,7 +183,14 @@ fun EpisodeListScreen(state: AppState, onEpisode: (String) -> Unit, onSettings: 
 @Composable
 fun FileListScreen(state: AppState, episode: String, onBack: () -> Unit, onFile: (String, id.umineko.translator.data.TasksEntry?) -> Unit) {
     val files = remember(state.tasks, episode) { state.tasks.filter { it.episode == episode } }
-    Scaffold(topBar = { TopAppBar(title = { Text("File $episode"), navigationIcon = { TextButton(onClick = onBack) { Text("‹") } } }) }) { pad ->
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("File $episode") },
+                navigationIcon = { TextButton(onClick = onBack) { Text("‹") } },
+            )
+        },
+    ) { pad ->
         LazyColumn(Modifier.fillMaxSize().padding(pad)) {
             items(files) { e ->
                 Card(Modifier.fillMaxWidth().padding(8.dp).clickable { onFile(e.file, e) }) {
@@ -219,7 +227,15 @@ fun FileChunksScreen(
             }
         }
     }
-    Scaffold(topBar = { TopAppBar(title = { Text(stem), navigationIcon = { TextButton(onClick = onBack) { Text("‹") } } }) }) { pad ->
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(stem) },
+                navigationIcon = { TextButton(onClick = onBack) { Text("‹") } },
+            )
+        },
+    ) { pad ->
+
         Column(Modifier.fillMaxSize().padding(pad)) {
             if (state.loading) LinearProgressIndicator(Modifier.fillMaxWidth())
             err?.let { Text(it, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(12.dp)) }

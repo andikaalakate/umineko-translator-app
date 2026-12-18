@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MyApplicationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ProjectSubType>
+  </ProjectSubType>
+  <DefaultLanguage>en</DefaultLanguage>
+  <UIPathAndNamespace>
+    <MainForm>MainForm</MainForm>
+    <Name>UminekoTranslator</Name>
+    <BinPath>..\bin\</BinPath>
+    <Namespace>UminekoTranslator</Namespace>
+  </UIPathAndNamespace>
+  <MySubMain>false</MySubMain>
+</MyApplicationData>

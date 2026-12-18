@@ -1,16 +1,18 @@
 [versions]
-agp = "8.5.2"
-kotlin = "1.9.24"
-compose-bom = "2024.06.00"
-activity-compose = "1.9.0"
-navigation-compose = "2.7.7"
-lifecycle-viewmodel-compose = "2.8.4"
-kotlinx-serialization-json = "1.7.1"
+# Coherent set: AGP 8.7.3 + Gradle 8.9 + Kotlin 2.0.21 (built-in Compose compiler
+# via org.jetbrains.kotlin.plugin.compose; no kotlinCompilerExtensionVersion).
+agp = "8.7.3"
+kotlin = "2.0.21"
+compose-bom = "2024.12.01"
+activity-compose = "1.9.3"
+navigation-compose = "2.8.5"
+lifecycle-viewmodel-compose = "2.8.7"
+kotlinx-serialization-json = "1.7.3"
 okhttp = "4.12.0"
 security-crypto = "1.1.0-alpha06"
 core-ktx = "1.13.1"
 junit = "4.13.2"
-coroutines = "1.8.1"
+coroutines = "1.9.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
@@ -31,3 +33,5 @@ junit = { group = "junit", name = "junit", version.ref = "junit" }
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+

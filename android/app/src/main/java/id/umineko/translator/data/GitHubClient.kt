@@ -3,7 +3,9 @@ package id.umineko.translator.data
 import android.util.Base64
 import java.io.IOException
 import java.util.concurrent.TimeUnit
+import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.JsonObject
+
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive

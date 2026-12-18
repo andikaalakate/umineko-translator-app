@@ -1,9 +1,10 @@
 // Top-level build file. Versions pinned in gradle/libs.versions.toml.
-// AGP 8.5.2 + Gradle 8.7 + Kotlin 1.9.24 (verified-compatible trio).
+// AGP 8.7.3 + Gradle 8.9 + Kotlin 2.0.21. Kotlin 2.0 Compose compiler is
+// provided by org.jetbrains.kotlin.plugin.compose (libs.plugins.kotlin.compose).
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.kotlin.android) apply false
     alias(libs.plugins.kotlin.serialization) apply false
-    // Compose compiler is driven by kotlin 1.9.24's built-in compose support
-    // via buildFeatures.compose; no separate compose plugin needed <1.10.
+    alias(libs.plugins.kotlin.compose) apply false
 }
+
