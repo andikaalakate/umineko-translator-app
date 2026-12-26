@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    "expo-router",
+    "expo-secure-store",
+    "expo-sharing",
+    "@react-native-vector-icons/material-design-icons",
+    "expo-font"
+  ]
+}

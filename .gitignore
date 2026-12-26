@@ -1,21 +1,13 @@
-## Android / Gradle
-.gradle/
-local.properties
-*/build/
-build/
-captures/
-.externalNativeBuild/
-.cxx/
-*.apk
-*.aab
-
-## .NET / VB
-bin/
-obj/
-*.user
-*.suo
-
-## Secrets
-*.keystore
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
 *.jks
+*.keystore
 keystore.properties
+.env*.local
+dist-apk/
+*.log
+
+.turbo/

@@ -1,0 +1,16 @@
+{
+  "name": "umineko-translator-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "check:fast": "turbo run typecheck test lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "build:web": "turbo run build",
+    "dev": "turbo run dev"
+  },
+  "devDependencies": {
+    "turbo": "^2.1.0",
+    "typescript": "^5.9.3"
+  }
+}
