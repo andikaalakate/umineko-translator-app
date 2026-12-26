@@ -26,7 +26,7 @@ export default function ({ config }: { config: ExpoConfig }): ExpoConfig {
     plugins: ['expo-router', 'expo-secure-store', './withUminekoAndroid'],
     extra: {
       ...config.extra,
-      githubClientId: '',
+      githubClientId: 'Ov23lifs2XoirLYfXi9N',
       eas: {
         projectId: '',
       },
