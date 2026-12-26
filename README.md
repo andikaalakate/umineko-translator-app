@@ -45,8 +45,14 @@ Desktop = web export Expo, bukan aplikasi native:
 
 ```bash
 pnpm --filter @umineko/translator exec expo export --platform web   # -> apps/translator/dist/
-pnpm dlx serve apps/translator/dist                                # lokal
+pnpm dlx serve -s apps/translator/dist                             # lokal (-s = SPA fallback)
 ```
+
+PENTING: web export adalah SPA Expo Router. Server statis WAJIB punya
+fallback semua path → `index.html` (`serve -s`, Netlify `public/_redirects`
+`/* /index.html 200` yang sudah ikut ter-export, atau rewrite Caddy/nginx
+setara). Tanpa itu reload/deep-link ke `/login`, `/editor` dll menampilkan
+"Unmatched Route — Page could not be found".
 
 Web memakai `tokenStore.web.ts` (localStorage), picker file web, dan unduhan Blob. Tidak ada wrapper Electron/Tauri.
 
