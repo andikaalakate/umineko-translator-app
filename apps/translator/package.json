@@ -19,6 +19,7 @@
     "@react-native-vector-icons/material-design-icons": "^14.0.2",
     "@rootnative/components": "^0.2.1",
     "@rootnative/core": "^0.2.1",
+    "@rootnative/inertia": "^0.1.5",
     "expo": "~58.1.5",
     "expo-clipboard": "^58.0.4",
     "expo-constants": "^58.0.16",
