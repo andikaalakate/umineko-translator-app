@@ -1,4 +1,4 @@
-import type { ProjectStorage } from './projectStore'
+import type { ProjectStorage } from './projectStoreCore'
 
 export const projectStorage: ProjectStorage = {
   async read(key: string): Promise<string | null> {

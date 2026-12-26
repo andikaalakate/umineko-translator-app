@@ -1,4 +1,4 @@
-import type { TokenStore } from './tokenStore'
+import type { TokenStore } from './tokenStoreCore'
 
 const KEY = 'access_token'
 

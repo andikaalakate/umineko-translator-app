@@ -1,6 +1,6 @@
 import { parsePacket, parsePacketIndex, type Packet, type PacketIndex } from './models'
 import { parseTasksYaml, type TasksEntry } from './tasksYaml'
-import type { TokenStore } from './tokenStore'
+import type { TokenStore } from './tokenStoreCore'
 
 // Port GitHubClient.kt: OAuth Device Flow + Contents API untuk
 // andikaalakate/umineko-idn-translation-work. client_id dari extra config

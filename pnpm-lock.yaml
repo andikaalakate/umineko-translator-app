@@ -114,6 +114,9 @@ importers:
       jest-expo:
         specifier: ~58.0.18
         version: 58.0.18(@babel/core@7.29.21)(@react-native/jest-preset@0.88.2(@babel/core@7.29.21)(react@19.3.0))(@types/react@19.3.4)(expo@58.1.5)(jest@30.5.2(@types/node@26.6.12))(react-native@0.88.2(@babel/core@7.29.21)(@react-native/metro-config@0.88.2(@babel/core@7.29.21))(@types/react@19.3.4)(react@19.3.0))(react@19.3.0)
+      source-map:
+        specifier: ^0.8.0
+        version: 0.8.0
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -4542,6 +4545,10 @@ packages:
   source-map@0.6.1:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
+
+  source-map@0.8.0:
+    resolution: {integrity: sha512-d8EqvL+k/SOXCreS/SUzg2ciyHqBBLcN/yuRjFsbvVhHTE2pgei7oAhmPM7kWFbkX6OSMQfUq4KbkF3au9lhYQ==}
+    engines: {node: '>= 12'}
 
   sprintf-js@1.0.3:
     resolution: {integrity: sha512-D9cPgkvLlV3t3IzL0D0YLvGA9Ahk4PcvVwUbN0dSGr1aP0Nrt4AEnTUbuGvquEC0mA64Gqt1fzirlRs5ibXx8g==}
@@ -10645,6 +10652,8 @@ snapshots:
   source-map@0.5.7: {}
 
   source-map@0.6.1: {}
+
+  source-map@0.8.0: {}
 
   sprintf-js@1.0.3: {}
 

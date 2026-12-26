@@ -1,6 +1,6 @@
 import Constants from 'expo-constants'
 import { GitHubClient } from './github'
-import { ProjectStore } from './projectStore'
+import { ProjectStore } from './projectStoreCore'
 import { projectStorage as webProjectStorage } from './projectStore.web'
 import { tokenStore } from './tokenStore.web'
 import type { Ports } from './ports'

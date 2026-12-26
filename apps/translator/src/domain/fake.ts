@@ -1,6 +1,6 @@
 import type { Ports } from './ports'
-import { ProjectStore, type ProjectStorage } from './projectStore'
-import type { TokenStore } from './tokenStore'
+import { ProjectStore, type ProjectStorage } from './projectStoreCore'
+import type { TokenStore } from './tokenStoreCore'
 import { GitHubClient } from './github'
 
 export class FakeTokenStore implements TokenStore {
